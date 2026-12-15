@@ -1,0 +1,20 @@
+ICT101|Programming I|ICT|4|60|40|Mon 09:00-11:00|Dr. Sharma
+MNC101|Calculus & Linear Algebra|M&C|4|60|40|Tue 09:00-11:00|Dr. Desai
+EVD101|Physics for Engineers|EVD|4|60|20|Wed 09:00-11:00|Dr. Rao
+COM101|Language and litrature|ALL|3|100|80|Thu 09:00-10:30|Ms. Kapoor
+MTH101|Mathematics I|ALL|4|100|60|Fri 09:00-11:00|Dr. Mehta
+ICT201|Data Structures & Algorithms|ICT|4|60|40|Mon 11:00-13:00|Dr. Patel
+MNC201|Probability & Statistics|M&C|4|60|40|Tue 11:00-13:00|Dr. Srinivasan
+EVD201|Digital Electronics|EVD|4|60|20|Wed 11:00-13:00|Dr. Iyer
+ICT202|Computer Organization|ICT|4|60|40|Thu 11:00-13:00|Dr. Bhatt
+MNC202|Discrete Mathematics|M&C|4|60|40|Fri 11:00-13:00|Dr. Roy
+ICT301|Database Systems|ICT|4|50|0|Mon 14:00-16:00|Dr. Shah
+ICT302|Operating Systems|ICT|4|50|0|Tue 14:00-16:00|Dr. Joshi
+MNC301|Graph Theory|M&C|4|50|0|Wed 14:00-16:00|Dr. Nair
+MNC302|Numerical Methods|M&C|4|50|0|Thu 14:00-16:00|Dr. Ghosh
+EVD301|Analog IC Design|EVD|4|40|0|Fri 14:00-16:00|Dr. Menon
+EVD302|Signals & Systems|EVD|4|40|20|Mon 16:00-18:00|Dr. Choudhary
+ICT401|Machine Learning|ICT|4|40|0|Tue 16:00-18:00|Dr. Kumar
+ICT402|Computer Networks|ICT|4|40|0|Wed 16:00-18:00|Dr. Shah
+MNC401|Optimization|M&C|4|40|0|Thu 16:00-18:00|Dr. Verma
+EVD401|VLSI System Design|EVD|4|40|0|Fri 16:00-18:00|Dr. Rao
